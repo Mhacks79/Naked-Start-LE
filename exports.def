@@ -1,0 +1,4 @@
+LIBRARY	"NakedStartLE"
+EXPORTS
+SKSEPlugin_Query
+SKSEPlugin_Load

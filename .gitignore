@@ -1,0 +1,4 @@
+tests/build/
+Builds/
+*.obj
+*.pdb
